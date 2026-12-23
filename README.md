@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tenovos is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/tenovos
+Tenovos provides an AI-native content intelligence platform that helps enterprises manage, curate, and optimize digital assets across the organization. Leveraging generative AI, Tenovos offers tools for content valuation, rights management, workflow automation, and personalized delivery. The platform serves industries such as CPG, financial services, media, and retail, enabling teams to track content usage, improve brand consistency, and accelerate time‑to‑market. Tenovos is recognized as a challenger in the 2026 Gartner Magic Quadrant for Digital Asset Management platforms.
+
+**Areas:** Company · AI · Content-Intelligence · Digital-Asset-Management · Enterprise
+
+## Tenovos on APIs.io
+
+Everything profiled for Tenovos is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tenovos/](https://apis.io/providers/tenovos/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Tenovos API](https://apis.io/apis/tenovos/tenovos-api/) — Tenovos API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-23); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tenovos Webhooks](https://apis.io/asyncapis/tenovos/tenovos-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PatchAssetIdLinkRequest](https://apis.io/schemas/tenovos/tenovos-patch-asset-id-link-request/)
+- [PostAssetContentPreviewRequest](https://apis.io/schemas/tenovos/tenovos-post-asset-content-preview-request/)
+- [PostAssetExposeRequest](https://apis.io/schemas/tenovos/tenovos-post-asset-expose-request/)
+- [PostAssetTransformRequest](https://apis.io/schemas/tenovos/tenovos-post-asset-transform-request/)
+- [PostAssetsAssetRequest](https://apis.io/schemas/tenovos/tenovos-post-assets-asset-request/)
+- [PostAssetsAssetResponse](https://apis.io/schemas/tenovos/tenovos-post-assets-asset-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tenovos Context](https://apis.io/jsonld/tenovos/tenovos-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tenovos API Rules](https://apis.io/rules/tenovos/tenovos-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tenovos Authentication](https://apis.io/security/tenovos/tenovos-authentication/)
+- [Tenovos Domain Security](https://apis.io/security/tenovos/tenovos-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tenovos.com)
+- [Documentation](https://developer.tenovos.com/)
+- [Blog](https://tenovos.com/resources/blog/)
+- [Security](https://tenovos.com/security/)
+- [Trust centre](https://trust.tenovos.com/)
+- [Terms of service](https://tenovos.com/terms-of-service/)
+- [Privacy policy](https://tenovos.com/privacy-policy/)
+- [GitHub](https://github.com/Tenovos)
+
+## API Evangelist rating
+
+**Kin Score 46.1** — developing · rubric 0.27.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 55.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 28.9 |
+
+**Agent readiness 37.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tenovos/](https://apis.io/providers/tenovos/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tenovos: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tenovos/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
